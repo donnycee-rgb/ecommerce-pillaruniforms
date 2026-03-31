@@ -9,8 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        charcoal: "#1F2937",
+        "charcoal-light": "#374151",
+        gold: "#C9A84C",
+        "gold-light": "#F5EDD6",
+        "off-white": "#F9F9F9",
+        white: "#FFFFFF",
       },
     },
   },
